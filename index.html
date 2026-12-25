@@ -1,0 +1,1441 @@
+<!doctype html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>Document</title>
+  </head>
+  <svg>
+    <symbol
+      id="organ"
+      width="18"
+      height="18"
+      viewBox="0 0 18 18"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        fill-rule="evenodd"
+        clip-rule="evenodd"
+        d="M9 3C7.3425 3 6 4.3425 6 6C6 7.6575 7.3425 9 9 9C10.6575 9 12 7.6575 12 6C12 4.3425 10.6575 3 9 3ZM10.5 6C10.5 5.175 9.825 4.5 9 4.5C8.175 4.5 7.5 5.175 7.5 6C7.5 6.825 8.175 7.5 9 7.5C9.825 7.5 10.5 6.825 10.5 6ZM13.5 12.75C13.35 12.2175 11.025 11.25 9 11.25C6.975 11.25 4.65 12.2175 4.5 12.7575V13.5H13.5V12.75ZM3 12.75C3 10.755 6.9975 9.75 9 9.75C11.0025 9.75 15 10.755 15 12.75V15H3V12.75Z"
+        fill="#3F484A"
+      ></path>
+    </symbol>
+  </svg>
+  <svg>
+    <symbol id="search" width="19" height="19" viewBox="0 0 19 19" fill="none">
+      <path
+        d="M8.4068 0.613281C6.84945 0.613281 5.32708 1.07574 4.03219 1.94217C2.73731 2.8086 1.72807 4.04008 1.1321 5.4809C0.536127 6.92172 0.380194 8.50716 0.684017 10.0367C0.98784 11.5663 1.73777 12.9713 2.83898 14.074C3.94019 15.1768 5.34322 15.9278 6.87064 16.232C8.39806 16.5363 9.98127 16.3801 11.4201 15.7833C12.8589 15.1865 14.0886 14.1759 14.9539 12.8792C15.8191 11.5825 16.2809 10.0579 16.2809 8.49841C16.2786 6.40784 15.4483 4.40355 13.9721 2.92529C12.4959 1.44703 10.4944 0.615548 8.4068 0.613281V0.613281ZM8.4068 14.0709C6.93612 14.0542 5.53037 13.4618 4.49038 12.4203C3.45038 11.3789 2.85875 9.97116 2.84208 8.49841C2.83673 7.76513 2.97702 7.03809 3.25478 6.35958C3.53254 5.68107 3.94223 5.06463 4.46003 4.5461C4.97783 4.02758 5.5934 3.61731 6.27096 3.33916C6.94852 3.06101 7.67454 2.92053 8.4068 2.92589C9.14491 2.89852 9.88072 3.02394 10.5682 3.2943C11.2557 3.56466 11.8802 3.97415 12.4024 4.49716C12.9247 5.02018 13.3336 5.64547 13.6036 6.33394C13.8736 7.02242 13.9988 7.75926 13.9715 8.49841C13.9902 9.23531 13.859 9.96831 13.586 10.6529C13.3129 11.3374 12.9037 11.9592 12.3832 12.4804C11.8627 13.0017 11.2418 13.4114 10.5582 13.6849C9.87463 13.9583 9.14266 14.0896 8.4068 14.0709Z"
+        fill="#666666"
+      ></path>
+      <path
+        d="M18.3373 16.904L14.1702 12.731C13.8862 12.4466 13.2883 12.8167 13.0043 13.1045C12.7204 13.3922 12.1216 13.8753 12.4056 14.1571L16.5727 18.3301C16.7962 18.5112 17.0743 18.6115 17.3618 18.6146C17.6493 18.6177 17.9294 18.5235 18.1568 18.3472C18.3601 18.1718 18.4912 17.9271 18.5245 17.6604C18.5579 17.3937 18.4911 17.1242 18.3373 16.904Z"
+        fill="#666666"
+      ></path>
+    </symbol>
+  </svg>
+  <svg>
+    <symbol id="ham" width="28" height="21" fill="none" class="toggle-menu">
+      <path
+        fill="#666"
+        d="M26.053.95H1.873a1.511 1.511 0 1 0 0 3.022h24.18a1.511 1.511 0 0 0 0-3.023Zm0 8.462H1.873a1.511 1.511 0 1 0 0 3.023h24.18a1.511 1.511 0 1 0 0-3.023Zm0 8.463H1.873a1.511 1.511 0 1 0 0 3.023h24.18a1.511 1.511 0 1 0 0-3.023Z"
+      ></path>
+    </symbol>
+  </svg>
+  <svg>
+    <symbol
+      id="more"
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      fill="none"
+    >
+      <path
+        fill="#3F484A"
+        d="M12 14.95c-.133 0-.258-.02-.375-.063a.877.877 0 0 1-.325-.212l-4.6-4.6a.948.948 0 0 1-.275-.7.95.95 0 0 1 .275-.7.948.948 0 0 1 .7-.275.95.95 0 0 1 .7.275l3.9 3.9 3.9-3.9a.948.948 0 0 1 .7-.275.95.95 0 0 1 .7.275.948.948 0 0 1 .275.7.948.948 0 0 1-.275.7l-4.6 4.6c-.1.1-.208.17-.325.212a1.105 1.105 0 0 1-.375.063Z"
+      />
+    </symbol>
+  </svg>
+  <svg>
+    <symbol
+      id="sim"
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="25"
+      fill="none"
+    >
+      <path
+        fill="#A72B77"
+        d="M8 19.5a.97.97 0 0 0 .713-.288A.968.968 0 0 0 9 18.5a.968.968 0 0 0-.287-.712A.967.967 0 0 0 8 17.5a.967.967 0 0 0-.713.288A.968.968 0 0 0 7 18.5c0 .283.096.52.287.712.192.192.43.288.713.288Zm0-4c.283 0 .52-.096.713-.287A.968.968 0 0 0 9 14.5v-2a.968.968 0 0 0-.287-.713A.967.967 0 0 0 8 11.5a.967.967 0 0 0-.713.287A.968.968 0 0 0 7 12.5v2c0 .283.096.52.287.713.192.191.43.287.713.287Zm4 4a.97.97 0 0 0 .713-.288A.968.968 0 0 0 13 18.5v-2a.968.968 0 0 0-.287-.713A.968.968 0 0 0 12 15.5a.968.968 0 0 0-.713.287.968.968 0 0 0-.287.713v2c0 .283.096.52.287.712.192.192.43.288.713.288Zm0-6c.283 0 .52-.096.713-.287A.968.968 0 0 0 13 12.5a.968.968 0 0 0-.287-.713A.968.968 0 0 0 12 11.5a.968.968 0 0 0-.713.287.968.968 0 0 0-.287.713c0 .283.096.52.287.713.192.191.43.287.713.287Zm4 6c.283 0 .52-.096.712-.288A.968.968 0 0 0 17 18.5a.968.968 0 0 0-.288-.712A.968.968 0 0 0 16 17.5a.968.968 0 0 0-.713.288.968.968 0 0 0-.287.712c0 .283.096.52.287.712.192.192.43.288.713.288Zm0-4a.97.97 0 0 0 .712-.287A.968.968 0 0 0 17 14.5v-2a.968.968 0 0 0-.288-.713A.968.968 0 0 0 16 11.5a.968.968 0 0 0-.713.287.968.968 0 0 0-.287.713v2c0 .283.096.52.287.713.192.191.43.287.713.287Zm-10 7c-.55 0-1.02-.196-1.412-.587A1.926 1.926 0 0 1 4 20.5V9.325a1.975 1.975 0 0 1 .575-1.4l4.85-4.85a1.975 1.975 0 0 1 1.4-.575H18c.55 0 1.02.196 1.413.587.391.392.587.863.587 1.413v16c0 .55-.196 1.02-.587 1.413A1.926 1.926 0 0 1 18 22.5H6Zm0-2h12v-16h-7.15L6 9.35V20.5Z"
+      />
+    </symbol>
+  </svg>
+  <svg>
+    <symbol
+      id="next"
+      xmlns="http://www.w3.org/2000/svg"
+      xml:space="preserve"
+      viewBox="0 0 24 24"
+      class=""
+    >
+      <path
+        d="m10.828 12 6.586-6.586a2 2 0 0 0-2.828-2.828l-8 8a2 2 0 0 0 0 2.828l8 8A1.992 1.992 0 0 0 16 22a2.013 2.013 0 0 0 1.414-3.414z"
+      ></path>
+    </symbol>
+  </svg>
+  <svg>
+    <symbol
+      id="prev"
+      xmlns="http://www.w3.org/2000/svg"
+      xml:space="preserve"
+      viewBox="0 0 24 24"
+    >
+      <path
+        d="m13.2 12-6.6 6.6c-.8.8-.7 2.1 0 2.8.8.7 2 .7 2.8 0l8-8c.8-.8.8-2 0-2.8l-8-8C9 2.2 8.5 2 8 2 6.9 2 6 3 6 4.1c0 .5.2 1 .6 1.4l6.6 6.5z"
+      ></path>
+    </symbol>
+  </svg>
+  <body>
+    <!-- ------------------------------------------------------------ -->
+    <!-- script js -->
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./node_modules/swiper/swiper-bundle.min.js"></script>
+    <!-- script js -->
+    <!-- ---------------------------------------------------------- -->
+    <header>
+      <!-- mobile-respnsive -->
+      <div
+        class="top-head container-lg h_70 d-flex justify-content-between align-items-center border-bottom border-1 px-1 d-md-none d-lg-none d-xl-none d-xxl-none"
+      >
+        <div class="right">
+          <button
+            class="border border-1 border-secondary d-flex justify-content-center align-items-center column-gap-1 bg-transparent"
+          >
+            <svg class="icon">
+              <use href="#organ"></use>
+            </svg>
+            <span class="fs-6 text-secondary fw-bold"> مشترک‌های سازمانی</span>
+          </button>
+        </div>
+        <div class="left d-flex align-items-center column-gap-2">
+          <svg class="icon">
+            <use href="#search"></use>
+          </svg>
+          <span class="text-black">|</span>
+          <span class="fw-bolder fs-6 text-secondary">EN</span>
+        </div>
+      </div>
+      <div
+        class="top-head container-lg h_70 flex justify-content-between align-items-center px-1 d-md-flex d-none d-lg-none d-xl-none d-xxl-none"
+      >
+        <div class="right">
+          <button
+            class="border border-1 border-secondary d-flex justify-content-center align-items-center column-gap-1 bg-transparent"
+          >
+            <svg class="icon">
+              <use href="#organ"></use>
+            </svg>
+            <span class="fs-6 text-secondary fw-bold"> مشترک‌های سازمانی</span>
+          </button>
+        </div>
+        <div class="left d-flex align-items-center column-gap-2">
+          <svg class="icon">
+            <use href="#search"></use>
+          </svg>
+          <span class="text-black">|</span>
+          <span class="fw-bolder fs-6 text-secondary">EN</span>
+        </div>
+      </div>
+      <div
+        class="bottom-head container-lg h_70 d-flex d-md-none d-lg-none d-xl-none d-xxl-none"
+      >
+        <div
+          class="right w-50 h-100 d-flex align-items-center justify-content-start pe-3 column-gap-3"
+        >
+          <svg class="icon">
+            <use href="#ham"></use>
+          </svg>
+          <img
+            src="./public/image/logo/rightel-logo-fa.svg"
+            alt=""
+            class="img-fluid"
+          />
+        </div>
+        <div
+          class="left w-50 h-100 ps-3 d-flex align-items-center justify-content-end column-gap-2"
+        >
+          <button
+            class="w-fit h-auto border border-0 rounded-4 py-2 px-3 d-flex justify-content-center align-items-center"
+          >
+            <span class="text-light fw-semibold text-nowrap"
+              >ترابرد به رایتل</span
+            >
+          </button>
+          <a href="#"
+            ><img
+              src="./public/image/myRightelMobileLogo.svg"
+              alt=""
+              class="img-fluid"
+          /></a>
+        </div>
+      </div>
+      <div
+        class="bottom-head container-lg h_70 d-flex d-md-flex d-none border-bottom border-1 d-lg-none d-xl-none d-xxl-none"
+      >
+        <div
+          class="right w-50 h-100 d-flex align-items-center justify-content-start pe-3 column-gap-3"
+        >
+          <svg class="icon">
+            <use href="#ham"></use>
+          </svg>
+          <img
+            src="./public/image/logo/rightel-logo-fa.svg"
+            alt=""
+            class="img-fluid"
+          />
+        </div>
+        <div
+          class="left w-50 h-100 ps-3 d-flex align-items-center justify-content-end column-gap-2"
+        >
+          <button
+            class="w-auto border border-0 rounded-4 py-2 px-4 d-flex justify-content-center align-items-center"
+          >
+            <span class="text-light fw-semibold">ترابرد به رایتل</span>
+          </button>
+          <a href="#"
+            ><img
+              src="./public/image/myRightelMobileLogo.svg"
+              alt=""
+              class="img-fluid"
+          /></a>
+        </div>
+      </div>
+      <!-- mobile-respnsive -->
+      <!-- ------------------------------------------------------>
+      <!-- desktop-responsive -->
+      <div
+        class="top-head w-75 mx-auto h_70 justify-content-between align-items-center px-1 d-md-none d-lg-flex d-sm-none d-none"
+      >
+        <div class="right">
+          <button
+            class="border border-1 border-secondary d-flex justify-content-center align-items-center column-gap-1 bg-transparent"
+          >
+            <span class="fs-6 text-secondary fw-bold"> مشترک‌های سازمانی</span>
+          </button>
+        </div>
+        <div class="left d-flex align-items-center column-gap-2">
+          <svg class="icon">
+            <use href="#search"></use>
+          </svg>
+          <span class="text-black">|</span>
+          <span class="fw-bolder fs-6 text-secondary">EN</span>
+          <button
+            class="w-fit h-auto border border-0 rounded-4 py-2 px-4 d-flex justify-content-center align-items-center"
+          >
+            <span class="fs-6 text-light fw-normal text-nowrap"
+              >ترابرد به رایتل</span
+            >
+          </button>
+          <a href="#"
+            ><img
+              src="./public/image/myRightelMobileLogo.svg"
+              alt=""
+              class="img-fluid"
+          /></a>
+        </div>
+      </div>
+      <div
+        class="bottom-head w-100 mx-auto h_70 d-md-none d-lg-flex justify-content-center d-sm-none d-none column-gap-3"
+      >
+        <div
+          class="right w-fit h-100 d-flex align-items-center justify-content-start pe-3 column-gap-3 px-1"
+        >
+          <img
+            src="./public/image/logo/rightel-logo-fa.svg"
+            alt=""
+            class="img-fluid"
+          />
+        </div>
+        <div
+          class="left w-50 h-100 ps-3 d-flex align-items-center justify-content-between column-gap-2 bg-transparent px-1 position-relative"
+        >
+          <div
+            class="item h-100 bg-transparent d-flex p-1 justify-content-center align-items-center"
+          >
+            <span class="m-item fs-6">محصولات</span>
+            <svg class="icon">
+              <use href="#more"></use>
+            </svg>
+            <div
+              class="dropdown-wrapper w-100 h-auto bg-light position-absolute top-100 start-0 overflow-hidden flex-column d-none z-3"
+            >
+              <div class="drop-item d-flex">
+                <div
+                  class="item-wrapper w-100 h-100 bg-light d-flex justify-content-center align-items-center"
+                >
+                  <span
+                    class="sub-item w-100 h-50 d-flex justify-content-center align-items-center text-secondary rounded-pill"
+                    >محصولات</span
+                  >
+                </div>
+                <div
+                  class="box w-100 h-100 bg-light position-absolute d-none pe-2"
+                >
+                  <div class="top">
+                    <div
+                      class="title d-flex w-fit h-auto column-gap-1 border-bottom border-2 border-secondary pb-1"
+                    >
+                      <svg class="icon">
+                        <use href="#sim"></use>
+                      </svg>
+                      <span>سیم کارت</span>
+                    </div>
+                    <ul class="d-flex flex-column row-gap-3">
+                      <li><a href="#" class="text-secondary">دائمی</a></li>
+                      <li><a href="#" class="text-secondary">اعتباری</a></li>
+                      <li>
+                        <a href="#" class="text-secondary">سیم کارت هدیه</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="drop-item d-flex">
+                <div
+                  class="item-wrapper w-100 h-100 bg-light d-flex justify-content-center align-items-center"
+                >
+                  <span
+                    class="sub-item w-100 h-50 d-flex justify-content-center align-items-center text-secondary rounded-pill"
+                    >محصولات</span
+                  >
+                </div>
+                <div
+                  class="box w-100 h-100 bg-light position-absolute d-none pe-2 top-0"
+                >
+                  <div class="top">
+                    <div
+                      class="title d-flex w-fit h-auto column-gap-1 border-bottom border-2 border-secondary pb-1"
+                    >
+                      <svg class="icon">
+                        <use href="#sim"></use>
+                      </svg>
+                      <span>سیم کارت</span>
+                    </div>
+                    <ul class="d-flex flex-column row-gap-3">
+                      <li><a href="#" class="text-secondary">دائمی</a></li>
+                      <li><a href="#" class="text-secondary">اعتباری</a></li>
+                      <li>
+                        <a href="#" class="text-secondary">سیم کارت هدیه</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="item h-100 bg-transparent d-flex p-1 justify-content-center align-items-center"
+          >
+            <span class="m-item fs-6">خدمات و سرگرمی</span>
+            <svg class="icon">
+              <use href="#more"></use>
+            </svg>
+            <div
+              class="dropdown-wrapper w-100 h-auto bg-light position-absolute top-100 start-0 overflow-hidden flex-column d-none z-3"
+            >
+              <div class="drop-item d-flex">
+                <div
+                  class="item-wrapper w-100 h-100 bg-light d-flex justify-content-center align-items-center"
+                >
+                  <span
+                    class="sub-item w-100 h-50 d-flex justify-content-center align-items-center text-secondary rounded-pill"
+                    >محصولات</span
+                  >
+                </div>
+                <div
+                  class="box w-100 h-100 bg-light position-absolute d-none pe-2"
+                >
+                  <div class="top">
+                    <div
+                      class="title d-flex w-fit h-auto column-gap-1 border-bottom border-2 border-secondary pb-1"
+                    >
+                      <svg class="icon">
+                        <use href="#sim"></use>
+                      </svg>
+                      <span>سیم کارت</span>
+                    </div>
+                    <ul class="d-flex flex-column row-gap-3">
+                      <li><a href="#" class="text-secondary">دائمی</a></li>
+                      <li><a href="#" class="text-secondary">اعتباری</a></li>
+                      <li>
+                        <a href="#" class="text-secondary">سیم کارت هدیه</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="drop-item d-flex">
+                <div
+                  class="item-wrapper w-100 h-100 bg-light d-flex justify-content-center align-items-center"
+                >
+                  <span
+                    class="sub-item w-100 h-50 d-flex justify-content-center align-items-center text-secondary rounded-pill"
+                    >محصولات</span
+                  >
+                </div>
+                <div
+                  class="box w-100 h-100 bg-light position-absolute d-none pe-2 top-0"
+                >
+                  <div class="top">
+                    <div
+                      class="title d-flex w-fit h-auto column-gap-1 border-bottom border-2 border-secondary pb-1"
+                    >
+                      <svg class="icon">
+                        <use href="#sim"></use>
+                      </svg>
+                      <span>سیم کارت</span>
+                    </div>
+                    <ul class="d-flex flex-column row-gap-3">
+                      <li><a href="#" class="text-secondary">دائمی</a></li>
+                      <li><a href="#" class="text-secondary">اعتباری</a></li>
+                      <li>
+                        <a href="#" class="text-secondary">سیم کارت هدیه</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="item h-100 bg-transparent d-flex p-1 justify-content-center align-items-center"
+          >
+            <span class="m-item fs-6">طرح ها و پیشنهاد‌ها</span>
+            <svg class="icon">
+              <use href="#more"></use>
+            </svg>
+            <div
+              class="dropdown-wrapper w-100 h-auto bg-light position-absolute top-100 start-0 overflow-hidden flex-column d-none z-3"
+            >
+              <div class="drop-item d-flex">
+                <div
+                  class="item-wrapper w-100 h-100 bg-light d-flex justify-content-center align-items-center"
+                >
+                  <span
+                    class="sub-item w-100 h-50 d-flex justify-content-center align-items-center text-secondary rounded-pill"
+                    >محصولات</span
+                  >
+                </div>
+                <div
+                  class="box w-100 h-100 bg-light position-absolute d-none pe-2"
+                >
+                  <div class="top">
+                    <div
+                      class="title d-flex w-fit h-auto column-gap-1 border-bottom border-2 border-secondary pb-1"
+                    >
+                      <svg class="icon">
+                        <use href="#sim"></use>
+                      </svg>
+                      <span>سیم کارت</span>
+                    </div>
+                    <ul class="d-flex flex-column row-gap-3">
+                      <li><a href="#" class="text-secondary">دائمی</a></li>
+                      <li><a href="#" class="text-secondary">اعتباری</a></li>
+                      <li>
+                        <a href="#" class="text-secondary">سیم کارت هدیه</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="drop-item d-flex">
+                <div
+                  class="item-wrapper w-100 h-100 bg-light d-flex justify-content-center align-items-center"
+                >
+                  <span
+                    class="sub-item w-100 h-50 d-flex justify-content-center align-items-center text-secondary rounded-pill"
+                    >محصولات</span
+                  >
+                </div>
+                <div
+                  class="box w-100 h-100 bg-light position-absolute d-none pe-2 top-0"
+                >
+                  <div class="top">
+                    <div
+                      class="title d-flex w-fit h-auto column-gap-1 border-bottom border-2 border-secondary pb-1"
+                    >
+                      <svg class="icon">
+                        <use href="#sim"></use>
+                      </svg>
+                      <span>سیم کارت</span>
+                    </div>
+                    <ul class="d-flex flex-column row-gap-3">
+                      <li><a href="#" class="text-secondary">دائمی</a></li>
+                      <li><a href="#" class="text-secondary">اعتباری</a></li>
+                      <li>
+                        <a href="#" class="text-secondary">سیم کارت هدیه</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="item h-100 bg-transparent d-flex p-1 justify-content-center align-items-center"
+          >
+            <span class="m-item fs-6">ثبت نام و خرید</span>
+            <svg class="icon">
+              <use href="#more"></use>
+            </svg>
+            <div
+              class="dropdown-wrapper w-100 h-auto bg-light position-absolute top-100 start-0 overflow-hidden flex-column d-none z-3"
+            >
+              <div class="drop-item d-flex">
+                <div
+                  class="item-wrapper w-100 h-100 bg-light d-flex justify-content-center align-items-center"
+                >
+                  <span
+                    class="sub-item w-100 h-50 d-flex justify-content-center align-items-center text-secondary rounded-pill"
+                    >محصولات</span
+                  >
+                </div>
+                <div
+                  class="box w-100 h-100 bg-light position-absolute d-none pe-2"
+                >
+                  <div class="top">
+                    <div
+                      class="title d-flex w-fit h-auto column-gap-1 border-bottom border-2 border-secondary pb-1"
+                    >
+                      <svg class="icon">
+                        <use href="#sim"></use>
+                      </svg>
+                      <span>سیم کارت</span>
+                    </div>
+                    <ul class="d-flex flex-column row-gap-3">
+                      <li><a href="#" class="text-secondary">دائمی</a></li>
+                      <li><a href="#" class="text-secondary">اعتباری</a></li>
+                      <li>
+                        <a href="#" class="text-secondary">سیم کارت هدیه</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="drop-item d-flex">
+                <div
+                  class="item-wrapper w-100 h-100 bg-light d-flex justify-content-center align-items-center"
+                >
+                  <span
+                    class="sub-item w-100 h-50 d-flex justify-content-center align-items-center text-secondary rounded-pill"
+                    >محصولات</span
+                  >
+                </div>
+                <div
+                  class="box w-100 h-100 bg-light position-absolute d-none pe-2 top-0"
+                >
+                  <div class="top">
+                    <div
+                      class="title d-flex w-fit h-auto column-gap-1 border-bottom border-2 border-secondary pb-1"
+                    >
+                      <svg class="icon">
+                        <use href="#sim"></use>
+                      </svg>
+                      <span>سیم کارت</span>
+                    </div>
+                    <ul class="d-flex flex-column row-gap-3">
+                      <li><a href="#" class="text-secondary">دائمی</a></li>
+                      <li><a href="#" class="text-secondary">اعتباری</a></li>
+                      <li>
+                        <a href="#" class="text-secondary">سیم کارت هدیه</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="item h-100 bg-transparent d-flex p-1 justify-content-center align-items-center"
+          >
+            <span class="m-item fs-6">درباره رایتل</span>
+            <svg class="icon">
+              <use href="#more"></use>
+            </svg>
+            <div
+              class="dropdown-wrapper w-100 h-auto bg-light position-absolute top-100 start-0 overflow-hidden flex-column d-none z-3"
+            >
+              <div class="drop-item d-flex">
+                <div
+                  class="item-wrapper w-100 h-100 bg-light d-flex justify-content-center align-items-center"
+                >
+                  <span
+                    class="sub-item w-100 h-50 d-flex justify-content-center align-items-center text-secondary rounded-pill"
+                    >محصولات</span
+                  >
+                </div>
+                <div
+                  class="box w-100 h-100 bg-light position-absolute d-none pe-2"
+                >
+                  <div class="top">
+                    <div
+                      class="title d-flex w-fit h-auto column-gap-1 border-bottom border-2 border-secondary pb-1"
+                    >
+                      <svg class="icon">
+                        <use href="#sim"></use>
+                      </svg>
+                      <span>سیم کارت</span>
+                    </div>
+                    <ul class="d-flex flex-column row-gap-3">
+                      <li><a href="#" class="text-secondary">دائمی</a></li>
+                      <li><a href="#" class="text-secondary">اعتباری</a></li>
+                      <li>
+                        <a href="#" class="text-secondary">سیم کارت هدیه</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="drop-item d-flex">
+                <div
+                  class="item-wrapper w-100 h-100 bg-light d-flex justify-content-center align-items-center"
+                >
+                  <span
+                    class="sub-item w-100 h-50 d-flex justify-content-center align-items-center text-secondary rounded-pill"
+                    >محصولات</span
+                  >
+                </div>
+                <div
+                  class="box w-100 h-100 bg-light position-absolute d-none pe-2 top-0"
+                >
+                  <div class="top">
+                    <div
+                      class="title d-flex w-fit h-auto column-gap-1 border-bottom border-2 border-secondary pb-1"
+                    >
+                      <svg class="icon">
+                        <use href="#sim"></use>
+                      </svg>
+                      <span>سیم کارت</span>
+                    </div>
+                    <ul class="d-flex flex-column row-gap-3">
+                      <li><a href="#" class="text-secondary">دائمی</a></li>
+                      <li><a href="#" class="text-secondary">اعتباری</a></li>
+                      <li>
+                        <a href="#" class="text-secondary">سیم کارت هدیه</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="item h-100 bg-transparent d-flex p-1 justify-content-center align-items-center"
+          >
+            <span class="m-item fs-6">پشتیبانی</span>
+            <svg class="icon">
+              <use href="#more"></use>
+            </svg>
+            <div
+              class="dropdown-wrapper w-100 h-auto bg-light position-absolute top-100 start-0 overflow-hidden flex-column d-none z-3"
+            >
+              <div class="drop-item d-flex">
+                <div
+                  class="item-wrapper w-100 h-100 bg-light d-flex justify-content-center align-items-center"
+                >
+                  <span
+                    class="sub-item w-100 h-50 d-flex justify-content-center align-items-center text-secondary rounded-pill"
+                    >محصولات</span
+                  >
+                </div>
+                <div
+                  class="box w-100 h-100 bg-light position-absolute d-none pe-2"
+                >
+                  <div class="top">
+                    <div
+                      class="title d-flex w-fit h-auto column-gap-1 border-bottom border-2 border-secondary pb-1"
+                    >
+                      <svg class="icon">
+                        <use href="#sim"></use>
+                      </svg>
+                      <span>سیم کارت</span>
+                    </div>
+                    <ul class="d-flex flex-column row-gap-3">
+                      <li><a href="#" class="text-secondary">دائمی</a></li>
+                      <li><a href="#" class="text-secondary">اعتباری</a></li>
+                      <li>
+                        <a href="#" class="text-secondary">سیم کارت هدیه</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="drop-item d-flex">
+                <div
+                  class="item-wrapper w-100 h-100 bg-light d-flex justify-content-center align-items-center"
+                >
+                  <span
+                    class="sub-item w-100 h-50 d-flex justify-content-center align-items-center text-secondary rounded-pill"
+                    >محصولات</span
+                  >
+                </div>
+                <div
+                  class="box w-100 h-100 bg-light position-absolute d-none pe-2 top-0"
+                >
+                  <div class="top">
+                    <div
+                      class="title d-flex w-fit h-auto column-gap-1 border-bottom border-2 border-secondary pb-1"
+                    >
+                      <svg class="icon">
+                        <use href="#sim"></use>
+                      </svg>
+                      <span>سیم کارت</span>
+                    </div>
+                    <ul class="d-flex flex-column row-gap-3">
+                      <li><a href="#" class="text-secondary">دائمی</a></li>
+                      <li><a href="#" class="text-secondary">اعتباری</a></li>
+                      <li>
+                        <a href="#" class="text-secondary">سیم کارت هدیه</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- desktop-responsive -->
+      <div
+        class="divider container-fluid d-md-none d-lg-flex d-sm-none d-none"
+      ></div>
+    </header>
+    <main>
+      <!-- ------------------------------------------------------------------ -->
+      <!-- mobile-responsive -->
+      <div
+        class="slide-wrap container bg-transparent mx-auto mt-3 py-3 d-lg-none"
+      >
+        <div class="swiper slide-bio">
+          <div class="swiper-wrapper position-relative">
+            <div class="swiper-slide d-flex flex-column">
+              <div
+                class="item-wrappeer w-100 h-100 d-flex flex-column row-gap-1"
+              >
+                <div
+                  class="right w-100 h-50 animate__animated animate__fadeInRightBig"
+                >
+                  <div class="wrapper w-fit h-100">
+                    <img
+                      src="./public/image/VOD_SLIDER.jpg"
+                      alt=""
+                      class="img-thumbnail w-fit h-100 object-fit-contain border border-0"
+                    />
+                  </div>
+                </div>
+                <div
+                  class="left w-100 h-50 py-1 px-3 d-flex flex-column justify-content-center align-items-center row-gap-3 animate__animated animate__fadeInLeftBig"
+                >
+                  <h2 class="fs-2">با اینترنت رایتل</h2>
+                  <p class="fs-5 fw-bold">بدون محدودیت فیلم و سریال ببین</p>
+                  <button class="px-4 h_40 border border-0 rounded-4">
+                    <a href="#" class="text-light"
+                      ><span class="fw-bold">اطلاعات بیشتر</span></a
+                    >
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide d-flex flex-column">
+              <div
+                class="item-wrappeer w-100 h-100 d-flex flex-column row-gap-1"
+              >
+                <div
+                  class="right w-100 h-50 animate__animated animate__fadeInRightBig"
+                >
+                  <div class="wrapper w-fit h-100">
+                    <img
+                      src="./public/image/friendslider.jpg"
+                      alt=""
+                      class="img-thumbnail w-fit h-100 object-fit-contain border border-0"
+                    />
+                  </div>
+                </div>
+                <div
+                  class="left w-100 h-50 py-1 px-3 d-flex flex-column justify-content-center align-items-center row-gap-3 animate__animated animate__fadeInLeftBig"
+                >
+                  <h2 class="fs-2">هر دعوت یه سود دوطرفه!</h2>
+                  <p class="sub-1 fw-bold">دوستتو رایتلی کن</p>
+                  <p class="sub-2 fw-normal">هر دو هدیه بگیرین</p>
+                  <button class="px-4 h_40 border border-0 rounded-4">
+                    <a href="#" class="text-light"
+                      ><span class="fw-bold">اطلاعات بیشتر</span></a
+                    >
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide d-flex flex-column">
+              <div
+                class="item-wrappeer w-100 h-100 d-flex flex-column row-gap-1"
+              >
+                <div
+                  class="right w-100 h-50 animate__animated animate__fadeInRightBig"
+                >
+                  <div class="wrapper w-fit h-100">
+                    <img
+                      src="./public/image/power.jpg"
+                      alt=""
+                      class="img-thumbnail w-fit h-100 object-fit-contain border border-0"
+                    />
+                  </div>
+                </div>
+                <div
+                  class="left w-100 h-50 py-1 px-3 d-flex flex-column justify-content-center align-items-center row-gap-3 animate__animated animate__fadeInLeftBig"
+                  animate__repeat-2
+                >
+                  <h2 class="fs-2">سرعت همین جاست</h2>
+                  <p class="fs-5 fw-bold">با مودم‌های جدید رایتل</p>
+                  <button class="px-4 h_40 border border-0 rounded-4">
+                    <a href="#" class="text-light"
+                      ><span class="fw-bold">اطلاعات بیشتر</span></a
+                    >
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide d-flex flex-column">
+              <div
+                class="item-wrappeer w-100 h-100 d-flex flex-column row-gap-1"
+              >
+                <div
+                  class="right w-100 h-50 animate__animated animate__fadeInRightBig"
+                >
+                  <div class="wrapper w-fit h-100">
+                    <img
+                      src="./public/image/free-delivery.jpg"
+                      alt=""
+                      class="img-thumbnail w-fit h-100 object-fit-contain border border-0"
+                    />
+                  </div>
+                </div>
+                <div
+                  class="left w-100 h-50 py-1 px-3 d-flex flex-column justify-content-center align-items-center row-gap-3 animate__animated animate__fadeInLeftBig"
+                >
+                  <h2 class="fs-2">ارسال سیم‌کارت رایگان شد!</h2>
+                  <p class="fs-5 fw-bold">فرصت استثنایی فقط تا پایان آذر</p>
+                  <button class="px-4 h_40 border border-0 rounded-4">
+                    <a href="#" class="text-light"
+                      ><span class="fw-bold">اطلاعات بیشتر</span></a
+                    >
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="swiper-pagination rounded-pill position-absolute d-flex justify-content-center align-items-center"
+          ></div>
+        </div>
+        <script>
+          var swiper = new Swiper(".slide-bio", {
+            pagination: {
+              el: ".swiper-pagination",
+            },
+            loop: true,
+            autoplay: {
+              delay: 4000,
+              disableOnInteraction: false,
+              pauseOnMouseEnter: true,
+            },
+            on: {
+              init: function () {
+                runAnimation(this);
+              },
+
+              slideChangeTransitionStart: function () {
+                runAnimation(this);
+              },
+            },
+          });
+
+          function runAnimation(swiper) {
+            const activeSlide = swiper.slides[swiper.activeIndex];
+
+            const elements = [
+              {
+                el: activeSlide.querySelector(".right"),
+                animation: "animate__fadeInRightBig",
+              },
+              {
+                el: activeSlide.querySelector(".left"),
+                animation: "animate__fadeInLeftBig",
+              },
+            ];
+
+            elements.forEach(({ el, animation }) => {
+              if (!el) return;
+
+              el.classList.remove(
+                "animate__fadeInRightBig",
+                "animate__fadeInLeftBig",
+              );
+
+              void el.offsetWidth;
+
+              el.classList.add(animation);
+            });
+          }
+        </script>
+      </div>
+      <!-- mobile-responsive -->
+      <!-- ------------------------------------------------------------------ -->
+      <!-- desktop-responsive -->
+      <div
+        class="slide-wrap container-xxl bg-transparent mx-auto mt-3 d-none d-lg-flex"
+      >
+        <div class="swiper slide-bio-d">
+          <div class="swiper-wrapper position-relative">
+            <div class="swiper-slide d-flex flex-column">
+              <div class="item-wrappeer w-100 h-100 d-flex">
+                <div
+                  class="right w-50 h-100 animate__animated animate__fadeInRightBig"
+                >
+                  <div class="wrapper w-fit h-100">
+                    <img
+                      src="./public/image/VOD_SLIDER.jpg"
+                      alt=""
+                      class="img-thumbnail w-fit h-100 object-fit-cover border border-0"
+                    />
+                  </div>
+                </div>
+                <div
+                  class="left w-50 h-100 py-1 px-3 d-flex flex-column row-gap-4 justify-content-center align-items-start animate__animated animate__fadeInLeftBig"
+                >
+                  <div class="first">
+                    <h2 class="head fw-bolder">با اینترنت رایتل</h2>
+                  </div>
+                  <div
+                    class="second d-flex align-items-end justify-content-between"
+                  >
+                    <p class="fs-2 fw-normal w-50 text-end lh-base">
+                      بدون محدودیت فیلم و سریال ببین
+                    </p>
+                    <button class="px-4 h_40 border border-0 rounded-4">
+                      <a href="#" class="text-light"
+                        ><span class="fw-bold">اطلاعات بیشتر</span></a
+                      >
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide d-flex flex-column">
+              <div class="item-wrappeer w-100 h-100 d-flex">
+                <div
+                  class="right w-50 h-100 animate__animated animate__fadeInRightBig"
+                >
+                  <div class="wrapper w-fit h-100">
+                    <img
+                      src="./public/image/friendslider.jpg"
+                      alt=""
+                      class="img-thumbnail w-fit h-100 object-fit-cover border border-0"
+                    />
+                  </div>
+                </div>
+                <div
+                  class="left w-50 h-100 py-1 px-3 d-flex flex-column justify-content-center align-items-start row-gap-4 animate__animated animate__fadeInLeftBig"
+                >
+                  <div class="first">
+                    <h2 class="head fw-bolder">هر دعوت یه سود دوطرفه!</h2>
+                  </div>
+                  <div
+                    class="second w-100 d-flex align-items-end justify-content-between"
+                  >
+                    <div class="w-100 d-flex flex-column row-gap-2">
+                      <p class="sub-1 fs-2 fw-bold text-end w-100">
+                        دوستتو رایتلی کن
+                      </p>
+                      <p class="sub-2 fs-4 fw-normal text-end w-100">
+                        هر دو هدیه بگیرین
+                      </p>
+                    </div>
+                    <button
+                      class="px-4 h_40 border border-0 rounded-4 text-nowrap"
+                    >
+                      <a href="#" class="text-light"
+                        ><span class="fw-bold">اطلاعات بیشتر</span></a
+                      >
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide d-flex flex-column">
+              <div class="item-wrappeer w-100 h-100 d-flex">
+                <div
+                  class="right w-50 h-100 animate__animated animate__fadeInRightBig"
+                >
+                  <div class="wrapper w-fit h-100">
+                    <img
+                      src="./public/image/power.jpg"
+                      alt=""
+                      class="img-thumbnail w-fit h-100 object-fit-contain border border-0"
+                    />
+                  </div>
+                </div>
+                <div
+                  class="left w-50 h-100 py-1 px-3 d-flex flex-column justify-content-center align-items-start row-gap-4 animate__animated animate__fadeInLeftBig"
+                >
+                  <div class="first">
+                    <h2 class="head fw-bolder">سرعت همین جاست</h2>
+                  </div>
+                  <div
+                    class="second w-100 d-flex align-items-end justify-content-between"
+                  >
+                    <p class="fs-2 fw-normal w-50 text-end lh-base text-nowrap">
+                      با مودم‌های جدید رایتل
+                    </p>
+                    <button class="px-4 h_40 border border-0 rounded-4">
+                      <a href="#" class="text-light"
+                        ><span class="fw-bold">اطلاعات بیشتر</span></a
+                      >
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide d-flex flex-column">
+              <div class="item-wrappeer w-100 h-100 d-flex">
+                <div
+                  class="right w-50 h-100 animate__animated animate__fadeInRightBig"
+                >
+                  <div class="wrapper w-fit h-100">
+                    <img
+                      src="./public/image/free-delivery.jpg"
+                      alt=""
+                      class="img-thumbnail w-fit h-100 object-fit-contain border border-0"
+                    />
+                  </div>
+                </div>
+                <div
+                  class="left w-50 h-100 py-1 px-3 d-flex flex-column justify-content-center align-items-start row-gap-4 animate__animated animate__fadeInLeftBig"
+                >
+                  <div class="first">
+                    <h2 class="fs-2">ارسال سیم‌کارت رایگان شد!</h2>
+                  </div>
+                  <div
+                    class="second w-100 d-flex align-items-end justify-content-between"
+                  >
+                    <p class="fs-2 fw-normal w-50 text-end lh-sm text-nowrap">
+                      فرصت استثنایی فقط تا پایان آذر
+                    </p>
+                    <button class="px-4 h_40 border border-0 rounded-4">
+                      <a href="#" class="text-light"
+                        ><span class="fw-bold">اطلاعات بیشتر</span></a
+                      >
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- <div
+               class="swiper-pagination rounded-pill position-absolute d-flex justify-content-center align-items-center"
+             ></div> -->
+          <div class="wrap-but w-100 bg-primary">
+            <div class="swiper-button-next border border-1 rounded-pill">
+              <svg class="nav-icon">
+                <use href="#next"></use>
+              </svg>
+            </div>
+            <div class="swiper-button-prev border border-1 rounded-pill">
+              <svg class="nav-icon">
+                <use href="#prev"></use>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <script>
+          var swiper = new Swiper(".slide-bio-d", {
+            pagination: {
+              el: ".swiper-pagination",
+            },
+            navigation: {
+              nextEl: ".swiper-button-next",
+              prevEl: ".swiper-button-prev",
+            },
+            loop: true,
+            autoplay: {
+              delay: 4000,
+              disableOnInteraction: false,
+              pauseOnMouseEnter: true,
+            },
+            on: {
+              init: function () {
+                runAnimation(this);
+              },
+
+              slideChangeTransitionStart: function () {
+                runAnimation(this);
+              },
+            },
+          });
+
+          function runAnimation(swiper) {
+            const activeSlide = swiper.slides[swiper.activeIndex];
+
+            const elements = [
+              {
+                el: activeSlide.querySelector(".right"),
+                animation: "animate__fadeInRightBig",
+              },
+              {
+                el: activeSlide.querySelector(".left"),
+                animation: "animate__fadeInLeftBig",
+              },
+            ];
+
+            elements.forEach(({ el, animation }) => {
+              if (!el) return;
+
+              el.classList.remove(
+                "animate__fadeInRightBig",
+                "animate__fadeInLeftBig",
+              );
+
+              void el.offsetWidth;
+
+              el.classList.add(animation);
+            });
+          }
+        </script>
+      </div>
+      <!-- desktop-responsive -->
+      <div
+        class="service container-sm mx-auto px-3 d-flex flex-column justify-content-between flex-lg-row column-gap-lg-3 mt-5"
+      >
+        <div
+          class="row-1 mb-2 w-100 d-flex justify-content-between align-items-center column-gap-3"
+        >
+          <div
+            class="box w-50 h-100 column-gap-1 border border-1 rounded rounded-3"
+          >
+            <a
+              href="#"
+              class="d-flex flex-column justify-content-center align-items-center h-100 row-gap-2"
+              ><img src="./public/image/sim-m.svg" alt="" /><span
+                >خرید سیم کارت</span
+              ></a
+            >
+          </div>
+          <div class="devider h-75"></div>
+          <div
+            class="box w-50 h-100 column-gap-1 border border-1 rounded rounded-3"
+          >
+            <a
+              href="#"
+              class="d-flex flex-column justify-content-center align-items-center h-100 row-gap-2"
+              ><img src="./public/image/sim-m.svg" alt="" /><span
+                >خرید سیم کارت</span
+              ></a
+            >
+          </div>
+          <div class="devider h-75 d-none d-lg-block"></div>
+        </div>
+        <div
+          class="row-2 mb-2 w-100 d-flex justify-content-between align-items-center column-gap-3"
+        >
+          <div
+            class="box w-50 h-100 column-gap-1 border border-1 rounded rounded-3"
+          >
+            <a
+              href="#"
+              class="d-flex flex-column justify-content-center align-items-center h-100 row-gap-2"
+              ><img src="./public/image/sim-m.svg" alt="" /><span
+                >خرید سیم کارت</span
+              ></a
+            >
+          </div>
+          <div class="devider h-75"></div>
+          <div
+            class="box w-50 h-100 column-gap-1 border border-1 rounded rounded-3"
+          >
+            <a
+              href="#"
+              class="d-flex flex-column justify-content-center align-items-center h-100 row-gap-2"
+              ><img src="./public/image/sim-m.svg" alt="" /><span
+                >خرید سیم کارت</span
+              ></a
+            >
+          </div>
+          <div class="devider h-75 d-none d-lg-block"></div>
+        </div>
+        <div
+          class="row-3 mb-2 w-100 d-flex justify-content-between align-items-center column-gap-3"
+        >
+          <div
+            class="box w-50 h-100 column-gap-1 border border-1 rounded rounded-3"
+          >
+            <a
+              href="#"
+              class="d-flex flex-column justify-content-center align-items-center h-100 row-gap-2"
+              ><img src="./public/image/sim-m.svg" alt="" /><span
+                >خرید سیم کارت</span
+              ></a
+            >
+          </div>
+          <div class="devider h-75"></div>
+          <div
+            class="box w-50 h-100 column-gap-1 border border-1 rounded rounded-3"
+          >
+            <a
+              href="#"
+              class="d-flex flex-column justify-content-center align-items-center h-100 row-gap-2"
+              ><img src="./public/image/sim-m.svg" alt="" /><span
+                >خرید سیم کارت</span
+              ></a
+            >
+          </div>
+        </div>
+      </div>
+      <div
+        class="suggust container-sm mx-auto my-4 p-2 d-flex flex-column justify-content-start align-items-center row-gap-3"
+      >
+        <h2 class="fs-5 fw-normal h-auto">پیشنهادهای ویژه</h2>
+        <div class="devide w-75 rounded-4 d-flex gap-2 overflow-hidden">
+          <div
+            class="tit-1 w-50 h-100 d-flex flex-column justify-content-between align-items-center fw-bold"
+          >
+            <span
+              class="w-100 h-100 d-flex justify-content-center align-items-center"
+              >ویژه</span
+            >
+          </div>
+          <div
+            class="tit-2 w-50 h-100 d-flex justify-content-center align-items-center fw-bold"
+          >
+            خدمات ارتباطی نوین
+          </div>
+        </div>
+        <!-- desktop-responsive s -->
+        <div class="wrapper-desktop container-sm d-none d-lg-flex column-gap-2">
+          <div class="wrapper-right h-100 w-50">
+            <div class="part1-d w-100 h-100 rounded-4 overflow-hidden">
+              <div
+                class="top w-100 h-25 d-flex flex-column justify-content-between align-items-center pt-2 pb-4 row-gap-2"
+              >
+                <h4 class="fw-bolder fs-4">اپلیکیشن رایتل من</h4>
+                <p class="fw-bold">
+                  با نصب اپلیکیشن رایتل من 5 گیگابایت اینترنت هدیه دریافت کنید
+                </p>
+                <button class="w-25 rounded-4 w-fit h-fit py-2 border border-0">
+                  <span class="text-white">اطلاعات بیشتر</span>
+                </button>
+              </div>
+              <div class="bottom w-100 h-75">
+                <img
+                  src="./public/image/my-rightel.jpg"
+                  alt=""
+                  class="w-100 h-100"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="wrapper-left w-50 h-100 d-flex flex-column row-gap-lg-2">
+            <div class="part2-d h-50 w-100 rounded-3 overflow-hidden">
+              <div class="image w-100 h-100 d-flex position-relative">
+                <img
+                  src="./public/image/forever-sim.jpg"
+                  alt=""
+                  class="img-fluid"
+                />
+                <div
+                  class="part-sec position-absolute h-100 d-flex flex-column justify-content-center row-gap-2"
+                >
+                  <h4 class="fs-4 fw-bold">هر‌دعوت، سود دوطرفه</h4>
+                  <p class="fw-bold">دوستتو رایتلی کن، هر دو هدیه بگیرین</p>
+                  <button
+                    class="w-50 rounded-4 w-fit h-fit py-2 border border-0 mt-2"
+                  >
+                    <span class="text-white">اطلاعات بیشتر</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="part3-d h-50 w-100 rounded-3 overflow-hidden">
+              <div class="image w-100 h-100 d-flex position-relative">
+                <img
+                  src="./public/image/Friends-special.jpg"
+                  alt=""
+                  class="img-fluid"
+                />
+                <div
+                  class="part-sec position-absolute h-100 d-flex flex-column justify-content-center row-gap-2"
+                >
+                  <h4 class="text-white fs-4 fw-bold">هر‌دعوت، سود دوطرفه</h4>
+                  <p class="text-white fw-bold">
+                    دوستتو رایتلی کن، هر دو هدیه بگیرین
+                  </p>
+                  <button
+                    class="w-50 rounded-4 w-fit h-fit py-2 border border-0 mt-2"
+                  >
+                    <span class="text-white">اطلاعات بیشتر</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- desktop-responsive e -->
+        <!-- mobile-respnsive s-->
+        <div
+          class="wrapper w-100 h-auto d-flex flex-column row-gap-2 d-lg-none p-2"
+        >
+          <div
+            class="right w-fit h-fit d-flex justify-content-center align-items-center"
+          >
+            <div class="part-1 w-100 h-auto rounded-4 overflow-hidden">
+              <div
+                class="top w-100 h-fit d-flex flex-column justify-content-center align-items-center pt-2 pb-4 row-gap-2"
+              >
+                <h4 class="fw-bolder fs-4">اپلیکیشن رایتل من</h4>
+                <p class="fw-bold">
+                  با نصب اپلیکیشن رایتل من 5 گیگابایت اینترنت هدیه دریافت کنید
+                </p>
+              </div>
+              <div class="bottom w-100 h-fit">
+                <img
+                  src="./public/image/my-rightel.jpg"
+                  alt=""
+                  class="img-fluid"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="wrapper-left h-auto d-flex flex-column row-gap-2 w-100">
+            <div class="part-2 w-100 h-auto rounded-4 overflow-hidden">
+              <div class="image w-100 h-100 d-flex position-relative">
+                <img
+                  src="./public/image/forever-sim.jpg"
+                  alt=""
+                  class="img-fluid"
+                />
+                <div
+                  class="part-sec position-absolute h-100 d-flex flex-column justify-content-center row-gap-2"
+                >
+                  <h4 class="text-black fs-4 fw-bold">هر‌دعوت، سود دوطرفه</h4>
+                  <p class="text-black fw-bold">
+                    دوستتو رایتلی کن، هر دو هدیه بگیرین
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="part-3 w-100 h-auto rounded-4 overflow-hidden">
+              <div class="image w-100 h-100 d-flex position-relative">
+                <img
+                  src="./public/image/Friends-special.jpg"
+                  alt=""
+                  class="img-fluid"
+                />
+                <div
+                  class="part-sec position-absolute h-100 d-flex flex-column justify-content-center row-gap-2"
+                >
+                  <h4 class="text-white fs-4 fw-bold">هر‌دعوت، سود دوطرفه</h4>
+                  <p class="text-white fw-bold">
+                    دوستتو رایتلی کن، هر دو هدیه بگیرین
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- mobile-respnsive e -->
+      </div>
+      <div
+        class="wrapper-slider container-xl d-flex flex-column align-items-center row-gap-2"
+      >
+        <h4 class="fw-semibold fs-5">پر بازدیدترین ها</h4>
+        <div class="swiper swiper-2 w-75">
+          <div class="swiper-wrapper gap-2">
+            <div
+              class="swiper-slide d-flex flex-column justify-content-center align-items-center row-gap-3 border border-2 rounded-3 py-3 shadow"
+            >
+              <img
+                src="./public/image/USSD-p.svg"
+                alt=""
+                class="img-fluid"
+              /><span>کد های دستوری</span>
+            </div>
+            <div
+              class="swiper-slide d-flex flex-column justify-content-center align-items-center row-gap-3 border border-2 rounded-3 py-3 shadow"
+            >
+              <img
+                src="./public/image/USSD-p.svg"
+                alt=""
+                class="img-fluid"
+              /><span>کد های دستوری</span>
+            </div>
+            <div
+              class="swiper-slide d-flex flex-column justify-content-center align-items-center row-gap-3 border border-2 rounded-3 py-3 shadow"
+            >
+              <img
+                src="./public/image/USSD-p.svg"
+                alt=""
+                class="img-fluid"
+              /><span>کد های دستوری</span>
+            </div>
+            <div
+              class="swiper-slide d-flex flex-column justify-content-center align-items-center row-gap-3 border border-2 rounded-3 py-3 shadow"
+            >
+              <img
+                src="./public/image/USSD-p.svg"
+                alt=""
+                class="img-fluid"
+              /><span>کد های دستوری</span>
+            </div>
+            <div
+              class="swiper-slide d-flex flex-column justify-content-center align-items-center row-gap-3 border border-2 rounded-3 py-3 shadow"
+            >
+              <img
+                src="./public/image/USSD-p.svg"
+                alt=""
+                class="img-fluid"
+              /><span>کد های دستوری</span>
+            </div>
+            <div
+              class="swiper-slide d-flex flex-column justify-content-center align-items-center row-gap-3 border border-2 rounded-3 py-3 shadow"
+            >
+              <img
+                src="./public/image/USSD-p.svg"
+                alt=""
+                class="img-fluid"
+              /><span>کد های دستوری</span>
+            </div>
+            <div
+              class="swiper-slide d-flex flex-column justify-content-center align-items-center row-gap-3 border border-2 rounded-3 py-3 shadow"
+            >
+              <img
+                src="./public/image/USSD-p.svg"
+                alt=""
+                class="img-fluid"
+              /><span>کد های دستوری</span>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+        <!-- Swiper JS -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+        <!-- Initialize Swiper -->
+        <script>
+          var swiper = new Swiper(".swiper-2", {
+            slidesPerView: 2.25,
+            spaceBetween: 30,
+          });
+        </script>
+      </div>
+    </main>
+  </body>
+</html>
