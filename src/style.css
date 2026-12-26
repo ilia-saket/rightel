@@ -17,4 +17,34 @@ svg {
 }
 
 main {
+  .bio-photo {
+    width: 96vw;
+    height: 860px;
+    background-image: url(../public/image/Mobilesize-1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    p {
+      text-align: justify;
+    }
+    button {
+      width: 40%;
+      height: 40px;
+      background-color: #a9b300;
+      font-size: 14px;
+      
+    }
+  }
+}
+@media screen and (min-width: 992px) {
+  .bio-photo{
+    width: 96vw !important;
+    height: 500px !important;
+    background-image: url(../public/image/desktop-size.jpg) !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position: 50% !important;
+    .bio{
+      width: 50% !important;
+    }
+  }
 }
