@@ -339,12 +339,14 @@ main {
       width: 100%;
       height: 100%;
       .swiper-slide {
+        height: 200px;
         text-align: center;
         font-size: 16px;
         display: flex;
         justify-content: center;
         align-items: center;
         border-color: rgb(239, 241, 242);
+        box-shadow: 2px 2px 5px gray;
         span {
           color: rgb(111, 121, 122);
         }
@@ -353,6 +355,40 @@ main {
           width: 72px;
           height: 72px;
           object-fit: cover;
+        }
+      }
+    }
+    .desk-container {
+      height: 246px;
+      .items {
+        width: 15%;
+        cursor: pointer;
+        transition: all 350ms;
+        img {
+          width: 96px;
+          height: 96px;
+        }
+        span {
+          font-size: 18px;
+          color: rgb(111, 121, 122);
+        }
+        &:hover {
+          row-gap: 38px !important;
+          box-shadow:
+            0px 2px 3px 0px rgba(0, 0, 0, 0.3),
+            0px 15px 10px -2px rgba(0, 0, 0, 0.15);
+          background-color: #eff1f2 !important;
+          .img-hover {
+            width: 96px;
+            height: 96px;
+            display: block !important;
+          }
+          .img-main {
+            display: none;
+          }
+          span {
+            color: black;
+          }
         }
       }
     }
