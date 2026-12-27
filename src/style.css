@@ -31,20 +31,58 @@ main {
       height: 40px;
       background-color: #a9b300;
       font-size: 14px;
-      
+    }
+  }
+  .apps {
+    height: 760px;
+    .p-main {
+      color: #3f484a;
+    }
+    .but-wrapper {
+      height: 80px;
+      .top {
+        color: rgb(63, 72, 74);
+        font-size: 14px;
+        border-color: rgb(63, 72, 74) !important;
+      }
+      .bootom {
+        font-size: 14px;
+        background-color: #a72b77;
+      }
     }
   }
 }
 @media screen and (min-width: 992px) {
-  .bio-photo{
+  .bio-photo {
     width: 96vw !important;
     height: 500px !important;
     background-image: url(../public/image/desktop-size.jpg) !important;
     background-repeat: no-repeat !important;
     background-size: cover !important;
     background-position: 50% !important;
-    .bio{
+    .bio {
       width: 50% !important;
+    }
+  }
+  .apps {
+    height: 460px !important;
+    .right {
+      width: 55% !important;
+      .linksapp {
+        height: 120px;
+        .app {
+          width: 33.33%;
+          background-color: #eff1f2;
+        }
+      }
+    }
+    .left {
+      width: 45% !important;
+      height: 100% !important;
+      img {
+        width: 100% !important;
+        height: 100% !important;
+      }
     }
   }
 }
