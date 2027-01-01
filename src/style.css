@@ -92,8 +92,19 @@ header {
               .box {
                 display: flex !important;
                 ul {
+                  width: 100% !important;
                   cursor: pointer;
+                  margin-top: 0.5rem !important;
+                  padding: 0.5rem !important;
                   li {
+                    a{
+                      transition: all 350ms;
+                    }
+                    &:hover{
+                      a{
+                        color: #88095e !important;
+                      }
+                    }
                     &::marker {
                       content: "" !important;
                     }
@@ -107,10 +118,8 @@ header {
               }
             }
           }
-
           .box {
             right: 100px;
-
             .top {
               .title {
                 cursor: pointer;
@@ -460,72 +469,170 @@ main {
             overflow: hidden;
           }
         }
-        img {
-          display: block;
-          width: 100%;
-          height: 65%;
-          object-fit: cover;
-        }
-        .but-wrapper {
-          button {
-            height: 40px;
-            right: 45%;
-            transition: all 350ms;
-            span {
-              font-size: 14px;
-              color: #a72b77;
-            }
-            &:hover {
-              background-color: #f8eef4 !important;
-              border-radius: 16px !important;
-            }
+      }
+    }
+  }
+  /* img { */
+  footer {
+    background-color: #eff1f2;
+    .contact-us {
+      background-color: #dbe4e6;
+      ul {
+        li {
+          .icon {
+            display: block;
+            width: 24px;
+            height: 24px;
+          }
+          &::marker {
+            content: "";
           }
         }
-        &:hover {
-          box-shadow: rgba(0, 0, 0, 0.2) 0px 2px 8px 2px;
+      }
+      .sell-wrapper {
+        .first-part,
+        .sec-part {
+          cursor: pointer;
+        }
+        .icon {
+          width: 24px;
+          height: 24px;
+          display: block;
         }
       }
     }
-    .more-news {
-      height: 40px;
-      button {
-        border-color: rgb(219, 228, 230) !important;
-        span {
-          color: #a72b77;
+    .acc-wrapper {
+      .accordion-item {
+        background-color: transparent;
+        border: none;
+        border-bottom: 1px solid #d7ddde;
+      }
+      .accordion-body {
+        li {
+          list-style: "";
+          a {
+            font-size: 14px;
+            color: #3f484a;
+            &:focus {
+              outline: none;
+            }
+          }
+        }
+      }
+      .accordion-button {
+        background-color: transparent;
+        &:focus {
+          outline: none;
+          box-shadow: none;
+        }
+        &::after {
+          margin-right: auto;
+          margin-left: 0px;
+          filter: brightness(0);
+        }
+      }
+    }
+    .quick-access-wrapper {
+      .title {
+        h2 {
           font-size: 14px;
         }
+        &::after {
+          content: "";
+          width: 100%;
+          height: 1px;
+          display: block;
+          background-color: #d7ddde;
+        }
+      }
+      ul {
+        list-style: "";
+        li {
+          width: 100%;
+          border-radius: 0.5rem;
+          transition: all 350ms;
+          cursor: pointer;
+          a {
+            color: #3f484a;
+            transition: all 350ms;
+          }
+          &:hover {
+            background-color: #dce0e4;
+            a {
+              color: #a72b77;
+            }
+          }
+        }
+      }
+      .social-wrapper {
+        .img-wrapper {
+          .icon {
+            width: 24px;
+            height: 24px;
+            display: block;
+          }
+        }
+        .namads {
+          height: 128px;
+        }
       }
     }
-    .desk-container {
-      height: 246px;
-      .items {
-        width: 15%;
-        cursor: pointer;
-        transition: all 350ms;
-        img {
-          width: 96px;
-          height: 96px;
+    .part-4 {
+      .namads {
+        height: 128px;
+      }
+      .title {
+        h2 {
+          font-size: 14px;
         }
-        span {
-          font-size: 18px;
-          color: rgb(111, 121, 122);
+        &::after {
+          content: "";
+          width: 100%;
+          height: 1px;
+          display: block;
+          background-color: #d7ddde;
         }
-        &:hover {
-          row-gap: 38px !important;
-          box-shadow:
-            0px 2px 3px 0px rgba(0, 0, 0, 0.3),
-            0px 15px 10px -2px rgba(0, 0, 0, 0.15);
-          background-color: #eff1f2 !important;
-          .img-hover {
+      }
+      .social-wrapper {
+        .img-wrapper {
+          .icon {
+            width: 24px;
+            height: 24px;
+            display: block;
+          }
+        }
+      }
+      .desk-container {
+        height: 246px;
+        .items {
+          width: 15%;
+          cursor: pointer;
+          transition: all 350ms;
+          img {
             width: 96px;
             height: 96px;
-            display: block !important;
-          }
-          .img-main {
-            display: none;
           }
           span {
-            color: black;
+            font-size: 18px;
+            color: rgb(111, 121, 122);
+          }
+          &:hover {
+            row-gap: 38px !important;
+            box-shadow:
+              0px 2px 3px 0px rgba(0, 0, 0, 0.3),
+              0px 15px 10px -2px rgba(0, 0, 0, 0.15);
+            background-color: #eff1f2 !important;
+            .img-hover {
+              width: 96px;
+              height: 96px;
+              display: block !important;
+            }
+            .img-main {
+              display: none;
+            }
+            span {
+              color: black;
+            }
           }
         }
       }
@@ -546,26 +653,42 @@ main {
     .bio {
       width: 50% !important;
     }
-  }
-  .apps {
-    height: 500px !important;
-    .right {
-      width: 55% !important;
-      .linksapp {
-        height: 120px;
-        .app {
-          width: 33.33%;
-          background-color: #eff1f2;
+    .copyright {
+      height: 70px;
+      background-color: #dbe4e6;
+      p {
+        font-size: 12px;
+        color: #3f484a;
+      }
+    }
+    .quickbutton {
+      width: 48px;
+      height: 48px;
+      background-color: #a72b77;
+      right: 30px;
+      bottom: 15px;
+      a {
+        .icon {
+          width: 24px;
+          height: 24px;
+          display: block;
+        }
+        &:focus {
+          outline: none;
         }
       }
     }
-    .left {
-      width: 45% !important;
-      height: 100% !important;
-      img {
-        width: 100% !important;
-        height: 100% !important;
-      }
-    }
+  }
+}
+@media screen and (min-width: 1200px) {
+  ul {
+    width: 50% !important;
+  }
+  .sell-wrapper {
+    width: 50% !important;
+  }
+  .quickbutton {
+    right: 48px;
+    bottom: 48px;
   }
 }
