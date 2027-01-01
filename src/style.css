@@ -450,6 +450,26 @@ main {
     .swiper {
       width: 100%;
       height: 100%;
+      .swiper-button-next,
+      .swiper-button-prev {
+        margin-top: -34px !important;
+        width: 40px;
+        height: 40px;
+        border-color: #a72b77 !important;
+        background-color: rgba(167, 43, 119, 0.2) !important;
+        &:hover {
+          background-color: #88095e !important;
+          .nav-icon {
+            fill: white;
+          }
+        }
+        .nav-icon {
+          width: 15px;
+          height: 15px;
+          fill: #a72b77;
+          display: block;
+        }
+      }
       .swiper-slide {
         width: 460px;
         height: 490px;
@@ -537,43 +557,6 @@ main {
             color: black;
           }
         }
-      }
-    }
-  }
-}
-@media screen and (min-width: 992px) {
-  .box {
-    border: none !important;
-  }
-  .bio-photo {
-    width: 96vw !important;
-    height: 500px !important;
-    background-image: url(../public/image/desktop-size.jpg) !important;
-    background-repeat: no-repeat !important;
-    background-size: cover !important;
-    background-position: 50% !important;
-    .bio {
-      width: 50% !important;
-    }
-  }
-  .apps {
-    height: 500px !important;
-    .right {
-      width: 55% !important;
-      .linksapp {
-        height: 120px;
-        .app {
-          width: 33.33%;
-          background-color: #eff1f2;
-        }
-      }
-    }
-    .left {
-      width: 45% !important;
-      height: 100% !important;
-      img {
-        width: 100% !important;
-        height: 100% !important;
       }
     }
   }
@@ -734,6 +717,44 @@ footer {
     }
   }
 }
+@media screen and (min-width: 992px) {
+  .box {
+    border: none !important;
+  }
+  .bio-photo {
+    width: 96vw !important;
+    height: 500px !important;
+    background-image: url(../public/image/desktop-size.jpg) !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position: 50% !important;
+    .bio {
+      width: 50% !important;
+    }
+  }
+  .apps {
+    height: 500px !important;
+    .right {
+      width: 55% !important;
+      .linksapp {
+        height: 120px;
+        .app {
+          width: 33.33%;
+          background-color: #eff1f2;
+        }
+      }
+    }
+    .left {
+      width: 45% !important;
+      height: 100% !important;
+      img {
+        width: 100% !important;
+        height: 100% !important;
+      }
+    }
+  }
+}
+
 @media screen and (min-width: 992px) {
   .box {
     border: none !important;

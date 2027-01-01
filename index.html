@@ -4,7 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./src/style.css" />
-    <link rel="shortcut icon" href="./public/image/favicon/faviconV2.png" type="image/x-icon">
+    <link
+      rel="shortcut icon"
+      href="./public/image/favicon/faviconV2.png"
+      type="image/x-icon"
+    />
     <title>صفحه اصلی-رایتل</title>
   </head>
   <svg>
@@ -2278,18 +2282,34 @@
                 </div>
               </div>
             </div>
+            <div class="wrap-but w-100 bg-primary">
+              <div class="swiper-button-next border border-1 rounded-pill">
+                <svg class="nav-icon">
+                  <use href="#next"></use>
+                </svg>
+              </div>
+              <div class="swiper-button-prev border border-1 rounded-pill">
+                <svg class="nav-icon">
+                  <use href="#prev"></use>
+                </svg>
+              </div>
+            </div>
           </div>
           <script>
             var swiper = new Swiper(".d-md-block", {
               slidesPerView: 2.25,
               spaceBetween: 30,
+              navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+              },
             });
           </script>
         </div>
         <!-- tablet responsive e -->
-        <!-- mobile responsive s -->
+        <!-- desktop responsive s -->
         <div class="news-slide-wrapper w-100">
-          <div class="swiper d-none d-lg-block">
+          <div class="swiper d-none d-lg-block swiper-block">
             <div class="swiper-wrapper">
               <div
                 class="swiper-slide bg-white d-flex flex-column row-gap-1 rounded-3 justify-content-between overflow-hidden mx-1 pb-2"
@@ -2474,15 +2494,31 @@
                 </div>
               </div>
             </div>
+            <div class="wrap-but w-100 bg-primary">
+              <div class="swiper-button-next border border-1 rounded-pill">
+                <svg class="nav-icon">
+                  <use href="#next"></use>
+                </svg>
+              </div>
+              <div class="swiper-button-prev border border-1 rounded-pill">
+                <svg class="nav-icon">
+                  <use href="#prev"></use>
+                </svg>
+              </div>
+            </div>
           </div>
           <script>
-            var swiper = new Swiper(".d-lg-block", {
+            var swiper = new Swiper(".swiper-block", {
               slidesPerView: 3.25,
               spaceBetween: 30,
+              navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+              },
             });
           </script>
         </div>
-        <!-- mobile responsive e -->
+        <!-- sedktop responsive e -->
         <div
           class="more-news w-100 d-flex justify-content-center align-content-center"
         >
